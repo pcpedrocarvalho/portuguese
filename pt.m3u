@@ -132,3 +132,5 @@ http://50.7.120.34:8080/FOX_LIFE/index.m3u8
 #EXTINF:-1 group-title="TV" tvg-id="FOXMOVIES@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Star_Movies_2023.svg/960px-Star_Movies_2023.svg.png",STAR MOVIES
 http://50.7.120.34:8080/FOX_MOVIES/index.m3u8
 
+#EXTINF:-1 group-title="TV" tvg-id="DAZN@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Star_Movies_2023.svg/960px-Star_Movies_2023.svg.png",DAZN
+http://50.7.120.34:8080/DAZN/index.m3u8
