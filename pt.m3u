@@ -98,3 +98,4 @@ http://50.7.120.34:8080/AXN_BLACK/index.m3u8
 
 #EXTINF:-1 group-title="TV" tvg-id="DAZN@SD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcV9Xyt5QMPD84KNNDcbLQ2LSN1HZoVrt4fAJ0jSs_gHCEvYPfaWEVrLY&s=10",DAZN 1
 http://50.7.120.34:8080/DAZN1/index.m3u8
+
