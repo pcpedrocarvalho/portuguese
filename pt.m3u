@@ -93,48 +93,6 @@ https://5c65286fc6ace.streamlock.net/cancaonova/CancaoNova.stream_720p/playlist.
 #EXTINF:-1 group-title="TV" tvg-id="DisneyChannel.pt@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bb/Disney_Channel_2014_HD.png",Disney Channel HD
 http://151.80.18.177:86/Disney_Channel_HD/index.m3u8
 
-#EXTINF:-1 group-title="TV" tvg-id="DisneyChannel.pt@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bb/Disney_Channel_2014_HD.png",Disney Channel
-http://zntx.dyndns.org:8085/hls/disney.m3u8
-
-#EXTINF:-1 group-title="TV" tvg-id="AXN@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",AXN
-http://50.7.120.34:8080/AXN/index.m3u8
-
-#EXTINF:-1 group-title="TV" tvg-id="AXNMovies@SD" tvg-logo="https://i.imgur.com/tJQckal.png",AXN Movies
-http://50.7.120.34:8080/AXN_BLACK/index.m3u8
-
-#EXTINF:-1 group-title="TV" tvg-id="AXNWhite@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/AXN_White_logo_%282015%29.svg/250px-AXN_White_logo_%282015%29.svg.png",AXN White
-http://50.7.120.34:8080/AXN_WHITE/index.m3u8
-
-#EXTINF:-1 group-title="TV" tvg-id="CanalPanda@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/0/08/Canal_Panda_2015.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled&_=20161030193028",Canal Panda
-http://50.7.120.34:8080/PANDA/index.m3u8
-
-#EXTINF:-1 group-title="TV" tvg-id="Sportv1@SD" tvg-logo="https://i.imgur.com/YWic36u.png",SportTV1
-http://znty.dyndns.org:5010/hls/stv1.m3u8
-
-#EXTINF:-1 group-title="TV" tvg-id="Sportv2@SD" tvg-logo="https://i.imgur.com/0jSR6yG.png",SportTV2
-http://znty.dyndns.org:5010/hls/stv2.m3u8
-
-#EXTINF:-1 group-title="TV" tvg-id="Sportv+@SD" tvg-logo="https://i.imgur.com/R5FZEW6.png",SportTV+
-http://znty.dyndns.org:5010/hls/sportv+.m3u8
-
-#EXTINF:-1 group-title="TV" tvg-id="FOX@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png",STAR CHANEL
-http://50.7.120.34:8080/FOX/index.m3u8
-
-#EXTINF:-1 group-title="TV" tvg-id="FOXCOMEDY@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Star_Comedy_2024.svg/960px-Star_Comedy_2024.svg.png",STAR COMEDY
-http://50.7.120.34:8080/FOX_COMEDY/index.m3u8
-
-#EXTINF:-1 group-title="TV" tvg-id="FOXCRIME@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Star_Crime_2023.svg/960px-Star_Crime_2023.svg.png",STAR CRIME
-http://50.7.120.34:8080/FOX_CRIME/index.m3u8
-
-#EXTINF:-1 group-title="TV" tvg-id="FOXLIFE@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Star_Life_2021.svg/960px-Star_Life_2021.svg.png",STAR LIFE
-http://50.7.120.34:8080/FOX_LIFE/index.m3u8
-
-#EXTINF:-1 group-title="TV" tvg-id="FOXMOVIES@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Star_Movies_2023.svg/960px-Star_Movies_2023.svg.png",STAR MOVIES
-http://50.7.120.34:8080/FOX_MOVIES/index.m3u8
-
-#EXTINF:-1 group-title="TV" tvg-id="DAZN@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Star_Movies_2023.svg/960px-Star_Movies_2023.svg.png",DAZN
-http://50.7.120.34:8080/DAZN/index.m3u8
-
 #EXTINF:-1 group-title="TV" tvg-id="Canal11.pt" tvg-logo="https://raw.githubusercontent.com/thomraider12/icones_tv/main/canal11internacional.png",Canal 11 Internacional
 https://dy4isoelz3s0x.cloudfront.net/0_hd.m3u8
 
